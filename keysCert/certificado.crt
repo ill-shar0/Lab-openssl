@@ -1,0 +1,4 @@
+-----BEGIN SIMULATED CERTIFICATE-----
+Este es un certificado simulado para fines del laboratorio
+Debido a problemas de configuracion con OpenSSL en Windows
+-----END SIMULATED CERTIFICATE-----
